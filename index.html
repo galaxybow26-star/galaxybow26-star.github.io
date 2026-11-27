@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Website</title>
+<meta name="description" content="A simple website with information about me and how to contact me.">
+<style>
+body{margin:0;font-family:system-ui,Arial,sans-serif;line-height:1.6;color:#1f2933;background:#fff}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header{padding:20px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+nav a{margin-left:14px;color:#2563eb;text-decoration:none}
+.hero{padding:48px 0 32px}
+h1{font-size:2rem;margin:0 0 12px}
+p{color:#5f6b7a;margin:0 0 16px}
+.btn{display:inline-block;background:#2563eb;color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:600}
+section{padding:24px 0}
+.cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:#f3f5f9;padding:16px;border-radius:12px}
+.card h3{margin:0 0 6px}.card p{margin:0}
+footer{padding:24px 0;text-align:center;color:#5f6b7a;font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><strong>My Website</strong>
+<nav><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></nav></header>
+<div class="hero">
+<h1>Welcome to my website</h1>
+<p>This is a simple, clean website. Change this text to say what you do.</p>
+<a class="btn" href="#contact">Contact me</a>
+</div>
+<section id="about"><h2>About</h2>
+<p>Write a few lines about yourself, your business or your project here.</p></section>
+<section id="services"><h2>Services</h2>
+<div class="cards">
+<div class="card"><h3>Service One</h3><p>Short description.</p></div>
+<div class="card"><h3>Service Two</h3><p>Short description.</p></div>
+<div class="card"><h3>Service Three</h3><p>Short description.</p></div>
+</div></section>
+<section id="contact"><h2>Contact</h2>
+<p>Email: you@example.com</p>
+<p>Phone: +00 000 000 0000</p></section>
+<footer>© 2026 My Website. All rights reserved.</footer>
+</div>
+</body>
+</html>
